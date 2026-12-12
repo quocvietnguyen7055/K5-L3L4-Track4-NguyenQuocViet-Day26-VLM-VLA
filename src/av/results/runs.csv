@@ -1,11 +1,11 @@
 time,command,commit,solution_sha,outcome
-2026-12-12T11:55:05+07:00,predict A,3e60745,c5ece3c9872c,134 ký tự
-2026-12-12T11:55:06+07:00,predict B,3e60745,c5ece3c9872c,145 ký tự
-2026-12-12T11:55:06+07:00,predict C,3e60745,c5ece3c9872c,145 ký tự
-2026-12-12T11:55:07+07:00,predict E,3e60745,c5ece3c9872c,163 ký tự
-2026-12-12T11:55:22+07:00,tau,3e60745,c5ece3c9872c,"lần 1, chọn tau 0.6, eval 5/5, 14 s"
-2026-12-12T11:55:57+07:00,guard --fallback,3e60745,c5ece3c9872c,"lần 1, chọn lane, eval 5/5, 35 s"
-2026-12-12T11:56:51+07:00,stale,3e60745,c5ece3c9872c,"lần 1, 54 s"
-2026-12-12T11:57:24+07:00,handback,3e60745,c5ece3c9872c,"lần 1, 25/25 eval tới đích, 33 s"
-2026-12-12T11:57:27+07:00,window,3e60745,c5ece3c9872c,W0.5:P0.19/R0.37 W1:P0.19/R0.46 W2:P0.12/R0.49 W3:P0.10/R0.58
-2026-12-12T11:57:32+07:00,jerk,3e60745,c5ece3c9872c,blend0:131.79 blend0.5:29.24
+2026-12-12T12:20:34+07:00,predict A,c078565,c5ece3c9872c,134 ký tự
+2026-12-12T12:20:35+07:00,predict B,c078565,c5ece3c9872c,145 ký tự
+2026-12-12T12:20:35+07:00,predict C,c078565,c5ece3c9872c,125 ký tự
+2026-12-12T12:20:36+07:00,predict E,c078565,c5ece3c9872c,122 ký tự
+2026-12-12T12:20:50+07:00,tau,c078565,c5ece3c9872c,"lần 1, chọn tau 0.6, eval 5/5, 13 s"
+2026-12-12T12:21:21+07:00,guard --fallback,c078565,c5ece3c9872c,"lần 1, chọn lane, eval 5/5, 31 s"
+2026-12-12T12:22:03+07:00,stale,c078565,c5ece3c9872c,"lần 1, 42 s"
+2026-12-12T12:22:29+07:00,handback,c078565,c5ece3c9872c,"lần 1, 25/25 eval tới đích, 26 s"
+2026-12-12T12:22:31+07:00,window,c078565,c5ece3c9872c,W0.5:P0.17/R0.37 W1:P0.15/R0.53 W2:P0.10/R0.69 W3:P0.07/R0.69
+2026-12-12T12:22:37+07:00,jerk,c078565,c5ece3c9872c,blend0:138.69 blend0.5:30.38
